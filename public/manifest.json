@@ -1,0 +1,15 @@
+{
+  "short_name": "Rocket Escape",
+  "name": "Rocket Escape",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#00ff88",
+  "background_color": "#000000"
+}
